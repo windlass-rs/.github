@@ -25,8 +25,8 @@ audit log, secrets in the OS keychain and a background daemon.
 | Project | What it is | Status |
 | --- | --- | --- |
 | [Dispatcher](https://github.com/windlass-rs/dispatcher) | A native API workbench: HTTP client, CLI, MCP server and browser bridge. Let your coding agent call your real APIs without handing it your credentials. [dispatche.rs](https://dispatche.rs) | Released (0.1.x) |
-| [Windlass](https://github.com/windlass-rs/dispatcher/blob/main/docs/plans/windlass.md) | The kernel: actions, approvals, audit, secrets, daemon and MCP, being extracted from Dispatcher into `windlass-*` crates. | In extraction |
-| Quarry | A database client built on Windlass. | In progress |
+| [Windlass](https://github.com/windlass-rs/dispatcher/tree/main/crates/windlass-core) | The kernel: actions, approvals, audit, secrets, daemon and MCP, being extracted from Dispatcher into `windlass-*` crates ([plan](https://github.com/windlass-rs/dispatcher/blob/main/docs/plans/windlass.md)). | In extraction |
+| [Quarry](https://github.com/windlass-rs/dispatcher/tree/main/crates/quarry-core) | A database client built on Windlass. | In progress |
 
 Install Dispatcher with Homebrew: `brew install windlass-rs/tap/dispatch`
 (the [tap](https://github.com/windlass-rs/homebrew-tap)), or see
