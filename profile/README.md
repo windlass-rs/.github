@@ -27,6 +27,7 @@ audit log, secrets in the OS keychain and a background daemon.
 | [Dispatcher](https://github.com/windlass-rs/dispatcher) | A native API workbench: HTTP client, CLI, MCP server and browser bridge. Let your coding agent call your real APIs without handing it your credentials. [dispatche.rs](https://dispatche.rs) | Released (0.1.x) |
 | [Windlass](https://github.com/windlass-rs/dispatcher/tree/main/crates/windlass-core) | The kernel: actions, approvals, audit, secrets, daemon and MCP, being extracted from Dispatcher into `windlass-*` crates ([plan](https://github.com/windlass-rs/dispatcher/blob/main/docs/plans/windlass.md)). | In extraction |
 | [Quarry](https://github.com/windlass-rs/dispatcher/tree/main/crates/quarry-core) | A database client built on Windlass. | In progress |
+| [Capstan](https://github.com/windlass-rs/dispatcher/blob/main/docs/plans/capstan.md) | A Kubernetes console your coding agent can't hurt prod with: every call names its context, reads are free, changes show a diff and ask, prod asks every time, Secret values never reach the model. Built on Windlass. | Wave 1 |
 
 Install Dispatcher with Homebrew: `brew install windlass-rs/tap/dispatch`
 (the [tap](https://github.com/windlass-rs/homebrew-tap)), or see
